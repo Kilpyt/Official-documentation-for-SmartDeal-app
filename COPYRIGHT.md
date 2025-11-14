@@ -54,7 +54,7 @@
 ## Контактная информация
 
 - **GitHub:** https://github.com/Kilpyt
-- **Email:** maksimm07091994@gmail.com
+- **Email:** maxip8825@gmail.com
 - **Репозиторий проекта:** https://github.com/Kilpyt/Calculator_prodaja
 
 ## Дата

@@ -88,7 +88,7 @@ SmartDeal - это калькулятор скидок для Android, кото�
 
 Если у вас есть вопросы о политике конфиденциальности, свяжитесь с нами:
 
-- **Email:** maksimm07091994@gmail.com
+- **Email:** maxip8825@gmail.com
 - **GitHub:** https://github.com/Kilpyt/Calculator_prodaja
 
 ## 9. Согласие
